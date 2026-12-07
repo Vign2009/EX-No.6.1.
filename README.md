@@ -46,23 +46,24 @@ We follow the same steps for aligning the components onto their respective      
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
 
 ## INPUT: 
+<img width="829" height="447" alt="Screenshot 2026-12-07 212516" src="https://github.com/user-attachments/assets/5cac7c01-18ad-418f-b86c-1dbe8ca22e4a" />
 
 #### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
+<img width="436" height="247" alt="Screenshot 2026-12-07 212510" src="https://github.com/user-attachments/assets/2f021d2e-71c8-4006-bdcb-c60f43810bd7" />
 
 #### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
+<img width="601" height="304" alt="Screenshot 2026-12-07 212505" src="https://github.com/user-attachments/assets/357c2510-4311-49a2-8ba0-32e74a92635b" />
 
 #### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
+<img width="553" height="369" alt="Screenshot 2026-12-07 212500" src="https://github.com/user-attachments/assets/a42d6250-03f3-418f-a534-493b5d3225c4" />
 
 #### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
+<img width="886" height="417" alt="Screenshot 2026-12-07 212454" src="https://github.com/user-attachments/assets/143ba0b1-b619-4ae8-8c34-c781cf36b5e1" />
 
 #### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
 
 ## OUTPUT:
+<img width="824" height="594" alt="Screenshot 2026-12-07 212448" src="https://github.com/user-attachments/assets/8b0b79d1-afc5-4b6a-9de7-e3f2156e2dff" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
